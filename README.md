@@ -20,8 +20,6 @@ Write by hand in Obsidian, move a word like a paragraph and link the ink to a pa
 
 [Download the Pulse Links trailer (65 s, MP4, 1080p60)](https://github.com/Allotrope-Labs/graphite/releases/download/1.0.0/Graphite-Pulse-Links.mp4)
 
-> **Desktop test build.** Community 1.1.0 is not yet available in the Obsidian Community Directory. Try it in a separate vault. Network access is [off by default](#network-access).
-
 ## The old way / The Graphite solution
 
 | The old way | The Graphite solution |
