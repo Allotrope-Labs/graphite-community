@@ -1,0 +1,12 @@
+node_modules/
+/dist/
+/data.json
+/graphite-recovery/
+.opencode/
+*.gph
+*.graphite
+!/resources/data/Welcome to Graphite!.graphite
+*.bak
+*.log
+.env*
+graphite-frame-*.json
