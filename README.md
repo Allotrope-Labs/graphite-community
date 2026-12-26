@@ -16,7 +16,7 @@ Write by hand in Obsidian, move a word like a paragraph and link the ink to a pa
 
 **[Install Community](#install)** · **[Quick Guide](docs/QUICK_GUIDE.md)** · [Switch editions](docs/SWITCHING-EDITIONS.md) · [Build and verify](#build-and-verify)
 
-[Roadmap](https://github.com/Allotrope-Labs/graphite#roadmap) · [Telegram](https://t.me/AllotropeLabs) · [Discord](https://discord.gg/YRmB8wxTX)
+[Support the Project](#support-the-project) · [Roadmap](#roadmap) · [Telegram](https://t.me/AllotropeLabs) · [Discord](https://discord.gg/YRmB8wxTX)
 
 [Download the Pulse Links trailer (65 s, MP4, 1080p60)](https://github.com/Allotrope-Labs/graphite/releases/download/1.0.0/Graphite-Pulse-Links.mp4)
 
@@ -83,6 +83,43 @@ Double-tap the frame and choose **Embed → Make collapsible**. Confirm both siz
 3. Restart Obsidian, enable Graphite under **Settings → Community plugins**, and check **Graphite → About → Community Edition**. Right-click a folder and choose **New Graphite file**.
 
 Requires Obsidian Desktop **1.5.3+**. Full uses `graphite` and has its own update channel. Enable only one edition per vault. To bring over settings, calibration and command hotkeys, use the [offline transfer tool](docs/SWITCHING-EDITIONS.md) before enabling the destination. The news feed never installs plugin updates.
+
+## Support the Project
+
+Graphite is 100% free and licensed under AGPL-3.0-only. To bring native high-frequency pen performance to mobile devices, I need dedicated testing hardware and focused dev-sprint time. Toss a coin and add a platform tag to your donation comment to help accelerate the feature you care about. Every contribution matters. Thank you for staying with us. ::)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DM-13-Prod/Graphite-Resources/main/output/current/still.webp">
+  <img src="https://raw.githubusercontent.com/DM-13-Prod/Graphite-Resources/main/output/current/loop.webp" alt="Funding progress for Graphite Core, Android and iPad tracks" width="100%">
+</picture>
+
+Support is voluntary. All features are free. Your browser loads the chart in this README from Graphite-Resources on GitHub. The Community plugin never requests funding data. The button below opens Lava.top.
+
+| Tag | Track and goal | What it accelerates |
+| --- | --- | --- |
+| **#Core** | Graphite Major Updates — **$350** | Advanced tools, procedural algorithms and deep Zero-UI polish. |
+| **#Android** | Android Tablet & S-Pen Port — **$1,000** | Android optimisation sprint plus Samsung tablet and stylus testing hardware. |
+| **#iPad** | iPadOS & macOS Port — **$1,500** | Apple ecosystem sprint plus iPad and Apple Pencil testing hardware. |
+
+Leave the comment empty for general support: 100% goes to the current leading track so the nearest goal closes faster.
+
+<p align="center"><a href="https://app.lava.top/allotrope?tabId=about"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/support-allotrope-light.svg"><img src="docs/assets/support-allotrope.svg" width="335" alt="Support Allotrope on Lava.top"></picture></a></p>
+
+P.S. Once all three tracks reach 100%, they merge to unlock the next allotropes: **Graphene & Carbyne**.
+
+## Roadmap
+
+Work on these features is already underway. Support for **#Core** helps us move faster across the roadmap. The **#Android** and **#iPad** tracks also fund development and testing on those devices.
+
+1. **Faster previews** for Graphite drawings.
+2. **Android** — bring Graphite to Android tablets.
+3. **iPad** — bring Graphite to iPadOS with Apple Pencil support.
+4. **Smoother interface animations** for menus, tools and transitions.
+5. **Drafting and handwritten tables** — precision drawing tools and more ways to create and edit tables by hand.
+6. **Graphite drawings in Markdown** — embed `.gph` files directly in `.md` notes.
+7. **Export** drawings as SVG, PDF and PNG.
+8. **Import** notes and drawings from Goodnotes, Nebo, Excalidraw and other note-taking apps.
+9. **Better recognition and everyday usability** — improve recognition algorithms and make common tasks easier.
 
 <a name="try-the-tutorial"></a>
 

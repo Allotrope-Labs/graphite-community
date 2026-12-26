@@ -16,7 +16,7 @@
 
 **[Установить Community](#install)** · **[Шпаргалка](docs/QUICK_GUIDE.ru.md)** · [Смена редакции](docs/SWITCHING-EDITIONS.md#смена-редакции) · [Сборка и проверка](#сборка-и-проверка)
 
-[Дорожная карта](https://github.com/Allotrope-Labs/graphite/blob/master/README.ru.md#дорожная-карта) · [Telegram](https://t.me/AllotropeLabs) · [Discord](https://discord.gg/YRmB8wxTX)
+[Поддержать проект](#поддержать-проект) · [Дорожная карта](#дорожная-карта) · [Telegram](https://t.me/AllotropeLabs) · [Discord](https://discord.gg/YRmB8wxTX)
 
 [Скачать трейлер Pulse Links (65 с, MP4, 1080p60)](https://github.com/Allotrope-Labs/graphite/releases/download/1.0.0/Graphite-Pulse-Links.mp4)
 
@@ -83,6 +83,40 @@
 3. Перезапустите Obsidian. Включите Graphite в разделе **Настройки → Сторонние плагины**. В **Graphite → О плагине** проверьте надпись **Community Edition**. Щёлкните правой кнопкой по папке и выберите **Создать файл Graphite**.
 
 Для Community нужен Obsidian Desktop **1.5.3 или новее**. У Full свой ID `graphite` и отдельный канал обновлений. В одном хранилище включайте только одну редакцию. До первого запуска новой редакции [перенесите настройки, калибровку и горячие клавиши](docs/SWITCHING-EDITIONS.md#смена-редакции). Лента новостей не устанавливает обновления плагина.
+
+## Поддержать проект
+
+Graphite полностью бесплатен и распространяется под AGPL-3.0-only. Чтобы принести на мобильные устройства нативную высокочастотную работу пера, мне нужны отдельное тестовое оборудование и сосредоточенное время dev-sprint. Подбросьте монетку и добавьте тег платформы в комментарий к переводу, чтобы ускорить важную для вас возможность. Важен каждый вклад. Спасибо, что остаётесь с нами. ::)
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DM-13-Prod/Graphite-Resources/main/output/current/still.webp"><img src="https://raw.githubusercontent.com/DM-13-Prod/Graphite-Resources/main/output/current/loop.webp" alt="Прогресс поддержки направлений Core, Android и iPad" width="100%"></picture>
+
+Поддержка добровольна. Все функции бесплатны. Диаграмму в README загружает браузер из Graphite-Resources на GitHub. Сам плагин Community не запрашивает данные о сборах. Кнопка ниже открывает Lava.top.
+
+| Тег | Направление и цель | Что ускоряет поддержка |
+| --- | --- | --- |
+| **#Core** | Graphite Major Updates — **$350** | Новые инструменты, процедурные алгоритмы и глубокая доработка Zero-UI. |
+| **#Android** | Android Tablet & S-Pen Port — **$1,000** | Оптимизация Android и планшет Samsung со стилусом для тестов. |
+| **#iPad** | iPadOS & macOS Port — **$1,500** | Спринт Apple и оборудование iPad с Apple Pencil. |
+
+Пустой комментарий означает общую поддержку: 100% уходит текущему лидирующему направлению, чтобы быстрее закрыть ближайшую цель.
+
+<p align="center"><a href="https://app.lava.top/allotrope?tabId=about"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/support-allotrope-light.svg"><img src="docs/assets/support-allotrope.svg" width="335" alt="Поддержать Allotrope на Lava.top"></picture></a></p>
+
+P.S. Когда все три направления достигнут 100%, они объединятся и откроют следующие аллотропы: **Graphene и Carbyne**.
+
+## Дорожная карта
+
+Работа уже идёт. Поддержка **#Core** ускоряет разработку всех девяти направлений. Сборы **#Android** и **#iPad** дополнительно финансируют перенос и тестирование Graphite на этих платформах.
+
+1. **Оптимизация предпросмотра** рисунков Graphite.
+2. **Версия для Android** с поддержкой планшетов и стилусов.
+3. **Версия для iPad** с поддержкой Apple Pencil.
+4. **Более плавные анимации** меню, инструментов и переходов.
+5. **Инструменты для черчения** и расширенные возможности создания и редактирования таблиц от руки.
+6. **Встраивание рисунков** `.gph` прямо в заметки Markdown (`.md`).
+7. **Экспорт** рисунков в SVG, PDF и PNG.
+8. **Импорт** заметок и рисунков из Goodnotes, Nebo, Excalidraw и других приложений для заметок.
+9. **Распознавание и удобство работы** — улучшим алгоритмы распознавания и упростим повседневные действия.
 
 <a name="попробуй-туториал"></a>
 
