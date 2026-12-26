@@ -1,38 +1,140 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/graphite-mark-inverted.svg"><img src="docs/assets/graphite-mark.svg" width="64" alt="Graphite"></picture>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/graphite-banner-light.svg"><img src="docs/assets/graphite-banner.svg" width="960" alt="Graphite — Paper never needed a toolbar. A local-first, pen-first canvas for Obsidian."></picture></p>
 
-# Graphite · Community Edition
+<p align="center">
+  <a href="#under-the-hood"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/badges/engine-light.svg"><img src="docs/assets/badges/engine.svg" width="224" alt="Engine: 2D VDB · Sparse"></picture></a>
+  <a href="LICENSE"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/badges/license-light.svg"><img src="docs/assets/badges/license.svg" width="224" alt="AGPL-3.0-only"></picture></a>
+  <a href="#storage-and-recovery"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/badges/format-light.svg"><img src="docs/assets/badges/format.svg" width="224" alt="GRPH · JSON"></picture></a>
+</p>
+<p align="center">
+  <a href="#install"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/badges/install-light.svg"><img src="docs/assets/badges/install.svg" width="224" alt="Install"></picture></a>
+  <a href="#reviewer-notes"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/badges/reviewer-notes-light.svg"><img src="docs/assets/badges/reviewer-notes.svg" width="224" alt="Reviewer Notes: Security disclosure"></picture></a>
+</p>
 
-[English](README.md) · [Памятка с иллюстрациями](docs/QUICK_GUIDE.ru.md) · [Смена редакции](docs/SWITCHING-EDITIONS.md#смена-редакции) · [Ревьюеру](docs/reviewer-notes/README.md)
+Пишите от руки в Obsidian, перемещайте слова как абзацы и связывайте штрихи с фрагментами заметок.
 
-Напиши два слова на листе в Obsidian. Сделай паузу и передвинь одно слово целиком, не выделяя каждый штрих. Обведи его эллипсом, чтобы связать с заметкой, заголовком или сайтом. Graphite сохраняет рукопись в хранилище, и её можно редактировать дальше.
+[English](README.md) · **Community Edition 1.1.0** · Obsidian Desktop 1.5.3+ · [Graphite Full](https://github.com/Allotrope-Labs/graphite/blob/master/README.ru.md)
 
-Community Edition — официальная редакция [Graphite от Allotrope](https://github.com/Allotrope-Labs/graphite). **Community 1.1.0 — внутренняя тестовая сборка для компьютера.** Идентификатор — `graphite-community`. В каталоге Obsidian эта сборка не опубликована. Для проверки используй отдельное хранилище.
+**[Установить Community](#install)** · **[Шпаргалка](docs/QUICK_GUIDE.ru.md)** · [Смена редакции](docs/SWITCHING-EDITIONS.md#смена-редакции) · [Сборка и проверка](#сборка-и-проверка)
+
+[Дорожная карта](https://github.com/Allotrope-Labs/graphite/blob/master/README.ru.md#дорожная-карта) · [Telegram](https://t.me/AllotropeLabs) · [Discord](https://discord.gg/YRmB8wxTX)
+
+[Скачать трейлер Pulse Links (65 с, MP4, 1080p60)](https://github.com/Allotrope-Labs/graphite/releases/download/1.0.0/Graphite-Pulse-Links.mp4)
+
+> **Тестовая сборка для компьютера.** Community 1.1.0 пока нет в каталоге Obsidian. Попробуйте её в отдельном хранилище. Доступ к сети [по умолчанию выключен](#сетевые-настройки).
+
+## Старый способ / решение Graphite
+
+| Старый способ | Решение Graphite |
+| --- | --- |
+| Неуклюжее лассо, чтобы просто передвинуть слово. | **Передвигайте слова без лассо.** Штрихи собираются в редактируемые поля; их можно разделять, объединять и трансформировать. |
+| Панели, ползунки и кнопки загромождают страницу. | Контекстное **Pie Menu** появляется по запросу и исчезает, когда больше не нужно. |
+| Холст живёт отдельно от заметок. | **Узлы Graphite** видны во встроенном графе и обратных ссылках Obsidian. |
+| Палитра ломается при смене темы. | **12 ролей цвета темы**, точный HEX и отдельное перо комментариев. |
+| Для доступа к записям нужны аккаунт и облако. | **Локальные файлы** в читаемом JSON или компактном GRPH без обязательного сервера и телеметрии. |
+
+Лассо остаётся удобным жестом-ластиком. Оно не требуется для группировки, выбора, перемещения и редактирования текста или полей.
+
+## Возможности
+
+Снято в Graphite в тестовом хранилище Obsidian. Жесты заданы по сценарию, выбрана обычная ручка толщиной 5 px. При касании кольцо становится золотистым. Схема стилуса в углу показывает жесты, а назначение кнопок зависит от вашего профиля.
+
+### Ножницы и Скрепка
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/highlights/fields-poster.webp"><img src="docs/assets/highlights/fields.webp" alt="Пунктир Скрепки соединяет Echo и Space. Ножницы разрезают связь, а отмена восстанавливает её." width="100%"></picture>
+
+Разделяйте и соединяйте поля, сохраняя возможность их править.
+
+### Трансформация поля
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/highlights/transform-poster.webp"><img src="docs/assets/highlights/transform.webp" alt="Выделенное слово Echo перемещают по холсту и пропорционально увеличивают за угловой маркер рамки." width="100%"></picture>
+
+Меняйте размер поля, а не пикселей.
+
+### Адаптивная геометрия
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/highlights/geometry-poster.webp"><img src="docs/assets/highlights/geometry.webp" alt="После отрыва пера Graphite выравнивает нарисованные от руки стрелку, волну и эллипс." width="100%"></picture>
+
+Почерк остаётся вашим. Геометрия помогает держать форму.
+
+### Перо комментариев
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/highlights/whisper-poster.webp"><img src="docs/assets/highlights/whisper.webp" alt="Кнопка с глазом рядом с масштабом скрывает рукописный комментарий «Time?» и показывает его снова." width="100%"></picture>
+
+Оставляйте на полях комментарии, которые не отвлекают от текста.
+
+### Пространственные ссылки
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/highlights/links-poster.webp"><img src="docs/assets/highlights/links.webp" alt="Обводим Echo и открываем предпросмотр раздела Acoustics" width="100%"></picture>
+
+Связывайте штрихи с файлами, заголовками, блоками и узлами графа.
+
+### Встраивание Markdown
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/highlights/embed-poster.webp"><img src="docs/assets/highlights/embed.webp" alt="При встраивании Acoustics чернила внутри рамки уходят в резерв. В меню рамки настраивают сворачивание, затем двойным касанием открывают заметку, прокручивают и сворачивают её." width="100%"></picture>
+
+Дважды коснитесь рамки и выберите **Встраивание → Сделать сворачиваемым**. Подтвердите оба размера. Двойное касание заголовка открывает заметку для чтения, а двойное касание страницы сворачивает её.
+
+<a name="install"></a>
 
 ## Установка и обновление
 
-1. Собери эту редакцию по инструкции ниже. Если Graphite уже установлен, сначала прочитай [как сменить редакцию](docs/SWITCHING-EDITIONS.md#смена-редакции).
-2. Отключи Graphite. Помести **`main.js`, `manifest.json` и `styles.css`** из одной сборки в `<хранилище>/.obsidian/plugins/graphite-community/`. Если папка настроек переименована, используй её вместо `.obsidian`. Для ручного обновления замени только эти три файла вместе.
-3. Перезапусти Obsidian. Включи Graphite в разделе **Настройки → Сторонние плагины**. В **Graphite → О плагине** проверь надпись **Community Edition**. Щёлкни правой кнопкой по папке и выбери **Создать файл Graphite**.
+1. Соберите Community [по инструкции ниже](#сборка-и-проверка). Если Graphite уже установлен, сначала прочитайте, [как сменить редакцию](docs/SWITCHING-EDITIONS.md#смена-редакции).
+2. Отключите Graphite. Поместите **`main.js`, `manifest.json` и `styles.css`** из одной сборки в `<хранилище>/.obsidian/plugins/graphite-community/`. Если папка настроек переименована, используйте её вместо `.obsidian`. При обновлении замените только эти три файла, сохранив `data.json`.
+3. Перезапустите Obsidian. Включите Graphite в разделе **Настройки → Сторонние плагины**. В **Graphite → О плагине** проверьте надпись **Community Edition**. Щёлкните правой кнопкой по папке и выберите **Создать файл Graphite**.
 
-Нужен Obsidian для компьютера **1.5.3 или новее**. У Full свой ID `graphite` и отдельный канал обновлений. В хранилище включай только одну редакцию. До первого запуска новой редакции [перенеси настройки, калибровку и горячие клавиши](docs/SWITCHING-EDITIONS.md#смена-редакции). Лента новостей не устанавливает обновления.
+Для Community нужен Obsidian Desktop **1.5.3 или новее**. У Full свой ID `graphite` и отдельный канал обновлений. В одном хранилище включайте только одну редакцию. До первого запуска новой редакции [перенесите настройки, калибровку и горячие клавиши](docs/SWITCHING-EDITIONS.md#смена-редакции). Лента новостей не устанавливает обновления плагина.
 
-## Попробуй туториал
+<a name="попробуй-туториал"></a>
 
-Заверши настройку и прими предложение открыть туториал или добавь его позже в разделе **Гайды и начало работы**. Лист `Welcome to Graphite!.graphite` доступен без интернета вместе с рукописным Залом славы, котиком-магом и Noti. Кнопка «Продолжить» откроет имеющуюся копию. Для замены отредактированного листа понадобится отдельное подтверждение. Обновление слоя Founders не перезаписывает рисунок.
+## Первые три минуты
 
-<picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/quick-guide/sheet.ru-light.svg"><img src="docs/assets/quick-guide/sheet.ru.svg" width="100%" alt="Перо и мышь, Pie-menu, поля и жесты. Текстовая версия — в памятке."></picture>
+Завершите настройку и выберите **«Поехали!»** или добавьте туториал позже в разделе **«Гайды и начало работы»**. Лист `Welcome to Graphite!.graphite` доступен без интернета вместе с рукописным Залом славы, котиком-магом и Noti. Кнопка **«Продолжить»** откроет имеющуюся копию. Для замены отредактированного листа понадобится отдельное подтверждение. Обновление слоя Founders не перезаписывает рисунок.
+
+1. Напишите два слова и сделайте паузу. Передвиньте одно слово **Трансформацией**, соедините оба **Скрепкой** и снова разделите **Ножницами**.
+2. Удерживайте перо на месте, проведите к сектору Pie и оторвите наконечник. Для перемещения холста зажмите `F9` и двигайте перо в воздухе. `Ctrl` + колесо меняет масштаб, `Esc` отменяет жест.
+3. Обведите слово эллипсом, нажмите `F9` → **Ссылка на заметку/файл** и выберите заметку, заголовок, блок или сайт.
+4. Нарисуйте прямоугольник и нажмите `F9` → **Встроить заметку**. Пишите поверх заметки прямо в рамке. Исходный Markdown останется прежним.
 
 ## Планшет и касания
 
-Выбери профиль устройства в разделе **Оборудование**. Для двухкнопочного пера назначь в драйвере **F9** на нижнюю кнопку и **F8** на верхнюю или измени пару в разделе **Управление → Планшет и перо**. На Surface и однокнопочном пере используй боковую кнопку. Проверь перо и касания в локальных тестовых полях. Управление мышью описано в [памятке](docs/QUICK_GUIDE.ru.md).
+Выберите профиль устройства в разделе **«Оборудование»**. Для двухкнопочного пера назначьте в драйвере **F9** на нижнюю кнопку и **F8** на верхнюю или измените пару в разделе **«Управление → Планшет и перо»**. На Surface и однокнопочном пере используйте боковую кнопку. Проверьте перо и касания в локальных тестовых полях. Управление мышью описано в [шпаргалке](docs/QUICK_GUIDE.ru.md).
 
-Нажим передают Pointer Events. Для открытия Pie-menu удерживай перо на месте. Intent Hold компенсирует пропущенные пакеты давления, не меняя штрих. Чтобы выключить компенсацию, задай **Пакеты компенсации → 0**. Сохранены Huion Fix и личная калибровка символов. Отдельный процесс Windows для чтения давления и команды записи для разработчиков доступны в Full.
+Нажим передают Pointer Events. **Intent Hold** позволяет открыть Pie-menu неподвижным пером, даже если после касания перестали поступать показания давления. Нажим при письме не меняется. Чтобы выключить компенсацию, задайте **Пакеты компенсации → 0**. В Community есть Huion Fix и личная калибровка символов. Отдельный процесс Windows для чтения давления и команды записи для разработчиков доступны в Full.
+
+<a name="storage-and-recovery"></a>
 
 ## Хранение и перенос
 
-Обе редакции открывают `.gph` и `.graphite` в форматах полный GRPH, компактный GRPH и читаемый JSON. В них работают поля, Whisper Ink, Pulse Links, карточки, вставки Markdown и восстановление. Сохраняй копии связанных заметок и папки настроек. В [инструкции по восстановлению](docs/format/README.md#восстановление-конспектов) описано, как вернуть копию рядом с оригиналом. Скрытые ответы и комментарии остаются в файле.
+Обе редакции открывают `.gph` и `.graphite`. В них работают поля, Whisper Ink, Pulse Links, карточки и вставки Markdown. Сохраняйте копии связанных заметок и папки настроек. В [инструкции по восстановлению](docs/format/README.md#восстановление-конспектов) описано, как вернуть копию рядом с оригиналом. Скрытые ответы и комментарии остаются в файле.
 
-Граф, поиск, обратные ссылки и теги используют в том числе внутренние интерфейсы Obsidian. Их поведение зависит от версии. Graph Banner и Breadcrumbs необязательны. Если после обновления Obsidian изменилось отображение, проверь раздел **Дополнительно**.
+Новые записи используют **GRPH 2.0 Exact**. Выберите **Compact GRPH** для экономии места или **Full JSON**, чтобы читать изменения в Git. Существующий файл сохраняет свой формат до преобразования. Проверить и экспортировать рисунок можно и [без Obsidian](tools/graphite.py):
+
+```sh
+python tools/graphite.py verify Lecture.graphite
+python tools/graphite.py export Lecture.graphite --pretty -o Lecture.json
+```
+
+<a name="under-the-hood"></a>
+
+## Под капотом
+
+<details><summary><strong>Как штрихи становятся полем · разреженная 2D VDB и воркеры</strong></summary>
+
+Graphite хранит каждый штрих как векторную линию с данными о времени и нажиме. Разреженная сетка объединяет соседние штрихи в поля. Когда вы двигаете поле, вместе с ним перемещаются исходные линии. Сетку можно скрыть. Для пустой части холста не нужна растровая картинка размером со страницу. Фоновый движок, кодек и отрисовка видимых участков могут работать параллельно в локальных воркерах.
+
+</details>
+<details><summary><strong>Граф и обратные ссылки · что произойдёт при переименовании заметки?</strong></summary>
+
+Если переименовать заметку в Obsidian, Graphite может обновить ссылки в других рисунках. Ссылки на сайты не создают узлов в графе. Граф, поиск, обратные ссылки и теги используют внутренние интерфейсы Obsidian, которые зависят от версии. Graph Banner и Breadcrumbs необязательны. Если после обновления изменилось отображение, проверьте раздел **«Дополнительно»**.
+
+</details>
+<details><summary><strong>Встраивание Markdown · где остаются пометки?</strong></summary>
+
+Obsidian показывает заметку, раздел или блок внутри рамки. Прежние штрихи внутри рамки уходят в резерв, откуда их можно вернуть. Новые пометки остаются в рисунке. Чтобы изменить сам текст, откройте исходную заметку.
+
+</details>
+
+<a name="reviewer-notes"></a>
 
 ## Сетевые настройки
 
@@ -40,9 +142,11 @@ Community Edition — официальная редакция [Graphite от All
 
 Отключение отменяет запросы и оставляет последние проверенные копии. Карточки открывают только описание релиза или настройки. Переход по ссылке и загрузка внешнего содержимого в Markdown работают отдельно. [Лимиты и кэш](docs/reviewer-notes/README.md#optional-network-access).
 
+**[Для ревьюеров: доступ к данным и безопасность](docs/reviewer-notes/README.md)** · [Локальные данные](docs/reviewer-notes/README.md#local-work-and-data) · [Интеграции](docs/reviewer-notes/README.md#internal-host-interfaces-and-updates)
+
 ## Сборка и проверка
 
-Запусти из корня этого репозитория с **Bun 1.3.14**. Соседняя копия Full и хранилище Obsidian не требуются.
+Запустите из корня этого репозитория с **Bun 1.3.14**. Соседняя копия Full и хранилище Obsidian не требуются.
 
 ```sh
 bun install --frozen-lockfile
@@ -52,6 +156,12 @@ bun run test
 bun run check:build
 ```
 
-В корне появятся `main.js` и `engine-worker.js`. Воркер, шаблоны, изображения и лицензии уже встроены в `main.js`. В [SOURCE.json](SOURCE.json) указаны исходный коммит, версия сборщика и SHA-256 файлов. Эту копию создаёт экспортёр. Изменения предлагай в [основном проекте](https://github.com/Allotrope-Labs/graphite).
+В корне появятся `main.js` и `engine-worker.js`. Воркер, шаблоны, изображения и лицензии уже встроены в `main.js`. В [SOURCE.json](SOURCE.json) указаны исходный коммит, версия сборщика и SHA-256 файлов. Эту копию создаёт экспортёр. Изменения предлагайте в [основном проекте](https://github.com/Allotrope-Labs/graphite).
 
-[AGPL-3.0-only](LICENSE) · [Авторы](docs/AUTHORS.md) · [Сторонние компоненты](docs/THIRD_PARTY_NOTICES.md) · [Discord](https://discord.gg/YRmB8wxTX) · [Telegram](https://t.me/AllotropeLabs)
+## Лицензия
+
+[GNU Affero General Public License v3.0-only](LICENSE) · [Сторонние компоненты](docs/THIRD_PARTY_NOTICES.md) · Шрифты README: [Caveat](docs/assets/quick-guide/CAVEAT-LICENSE.txt) · [DM Sans](docs/assets/DM-SANS-LICENSE.txt)
+
+---
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/noti-light.svg"><img src="docs/assets/noti.svg" alt="Noti, кот-талисман Graphite" width="180"></picture><br><em>Check out this cool kitty!</em><br><strong>Crafted with obsession by Allotrope.</strong><br><a href="docs/AUTHORS.md">Авторы</a> · <a href="LICENSE">AGPL-3.0-only</a> · <a href="docs/reviewer-notes/README.md">Безопасность</a></p>
